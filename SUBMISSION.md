@@ -2,7 +2,7 @@
 **Candidate Name:** Abhishek Sahu
 **Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BCE1709
 **GitHub Repository Link:** https://github.com/Abhishek-Sahu25/yubi-challenge-1-bond-pricing.git
-**Target Commit Hash:** 617b5d841c0accf783264137518cce1ef1929aff
+**Target Commit Hash:** 36b0d1e86def42fe18ac03e69d1443e8deaec8fd
 
 ## 1. Problem Definition
 Price fixed-income instruments deterministically in bulk from term sheets, market data, day counts, and cash-flow schedules, connecting price to investor demand. I model "price elasticity of demand" as new-issue demand sensitivity to price, derived from a yield-demand curve and bond duration, to compute market-clearing yield.
