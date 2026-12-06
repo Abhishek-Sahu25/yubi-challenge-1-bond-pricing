@@ -1,0 +1,288 @@
+{
+  "environment": {
+    "cpu": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "logical_cores": 8,
+    "python": "3.12.10",
+    "numpy": "2.1.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "threads_used": 1,
+    "chunk_elements": 65536
+  },
+  "universe": {
+    "seed": 7,
+    "bonds": 2000,
+    "frequency": {
+      "1": 339,
+      "2": 1001,
+      "4": 321,
+      "12": 339
+    },
+    "day_count": {
+      "30/360US": 351,
+      "30E/360": 345,
+      "ACT/360": 300,
+      "ACT/365F": 320,
+      "ACT/ACT-ICMA": 344,
+      "ACT/ACT-ISDA": 340
+    },
+    "amortizing": 210,
+    "size_classes": {
+      "4": 523,
+      "8": 352,
+      "16": 441,
+      "32": 396,
+      "64": 146,
+      "128": 85,
+      "256": 57
+    }
+  },
+  "compile": {
+    "bonds": 2000,
+    "median_s": 1.0931,
+    "bonds_per_s": 1830,
+    "us_per_bond": 546.5
+  },
+  "reference_engine": {
+    "price_per_s": 466.6,
+    "yield_solve_per_s": 47.9
+  },
+  "throughput": [
+    {
+      "rows": 1,
+      "megabytes": 0.0,
+      "price": {
+        "median_ms": 0.0307,
+        "rows_per_s": 32573
+      },
+      "risk": {
+        "median_ms": 0.0475,
+        "rows_per_s": 21053
+      },
+      "yield_from_price": {
+        "median_ms": 0.3638,
+        "rows_per_s": 2749
+      },
+      "price_on_curve": {
+        "median_ms": 0.0964,
+        "rows_per_s": 10373
+      },
+      "spread_from_price": {
+        "median_ms": 0.2396,
+        "rows_per_s": 4174
+      }
+    },
+    {
+      "rows": 10,
+      "megabytes": 0.01,
+      "price": {
+        "median_ms": 0.1255,
+        "rows_per_s": 79681
+      },
+      "risk": {
+        "median_ms": 0.2233,
+        "rows_per_s": 44783
+      },
+      "yield_from_price": {
+        "median_ms": 1.8777,
+        "rows_per_s": 5326
+      },
+      "price_on_curve": {
+        "median_ms": 0.3782,
+        "rows_per_s": 26441
+      },
+      "spread_from_price": {
+        "median_ms": 0.9462,
+        "rows_per_s": 10569
+      }
+    },
+    {
+      "rows": 100,
+      "megabytes": 0.06,
+      "price": {
+        "median_ms": 0.203,
+        "rows_per_s": 492610
+      },
+      "risk": {
+        "median_ms": 0.3536,
+        "rows_per_s": 282805
+      },
+      "yield_from_price": {
+        "median_ms": 2.9329,
+        "rows_per_s": 34096
+      },
+      "price_on_curve": {
+        "median_ms": 0.7705,
+        "rows_per_s": 129786
+      },
+      "spread_from_price": {
+        "median_ms": 1.9456,
+        "rows_per_s": 51398
+      }
+    },
+    {
+      "rows": 1000,
+      "megabytes": 0.7,
+      "price": {
+        "median_ms": 0.4224,
+        "rows_per_s": 2367424
+      },
+      "risk": {
+        "median_ms": 0.7468,
+        "rows_per_s": 1339047
+      },
+      "yield_from_price": {
+        "median_ms": 5.3265,
+        "rows_per_s": 187741
+      },
+      "price_on_curve": {
+        "median_ms": 2.3231,
+        "rows_per_s": 430459
+      },
+      "spread_from_price": {
+        "median_ms": 5.1429,
+        "rows_per_s": 194443
+      }
+    },
+    {
+      "rows": 10000,
+      "megabytes": 7.37,
+      "price": {
+        "median_ms": 2.5089,
+        "rows_per_s": 3985810
+      },
+      "risk": {
+        "median_ms": 4.7949,
+        "rows_per_s": 2085549
+      },
+      "yield_from_price": {
+        "median_ms": 29.3079,
+        "rows_per_s": 341205
+      },
+      "price_on_curve": {
+        "median_ms": 19.3928,
+        "rows_per_s": 515655
+      },
+      "spread_from_price": {
+        "median_ms": 39.1783,
+        "rows_per_s": 255243
+      }
+    },
+    {
+      "rows": 100000,
+      "megabytes": 73.74,
+      "price": {
+        "median_ms": 24.142,
+        "rows_per_s": 4142159
+      },
+      "risk": {
+        "median_ms": 48.546,
+        "rows_per_s": 2059902
+      },
+      "yield_from_price": {
+        "median_ms": 265.1516,
+        "rows_per_s": 377143
+      },
+      "price_on_curve": {
+        "median_ms": 165.8726,
+        "rows_per_s": 602872
+      },
+      "spread_from_price": {
+        "median_ms": 355.7491,
+        "rows_per_s": 281097
+      }
+    }
+  ],
+  "speedup_vs_reference": {
+    "at_rows": 100000,
+    "price": 8877,
+    "yield_from_price": 7872
+  },
+  "latency_us": {
+    "fast_price_warm": {
+      "n": 2000,
+      "p50_us": 28.0,
+      "p90_us": 28.4,
+      "p99_us": 43.9,
+      "max_us": 91.5
+    },
+    "fast_yield_warm": {
+      "n": 2000,
+      "p50_us": 342.5,
+      "p90_us": 351.1,
+      "p99_us": 459.9,
+      "max_us": 724.4
+    },
+    "reference_price_warm": {
+      "n": 400,
+      "p50_us": 570.4,
+      "p90_us": 577.0,
+      "p99_us": 768.0,
+      "max_us": 1062.1
+    },
+    "reference_yield_warm": {
+      "n": 80,
+      "p50_us": 2521.6,
+      "p90_us": 2621.3,
+      "p99_us": 2951.5,
+      "max_us": 2951.5
+    },
+    "fast_price_cold(compile+price)": {
+      "n": 300,
+      "p50_us": 201.0,
+      "p90_us": 209.2,
+      "p99_us": 333.8,
+      "max_us": 340.4
+    },
+    "reference_price_cold(build+price)": {
+      "n": 300,
+      "p50_us": 730.9,
+      "p90_us": 764.0,
+      "p99_us": 962.7,
+      "max_us": 1053.5
+    }
+  },
+  "parity_vs_decimal_engine": {
+    "clean_price_abs_error": {
+      "n": 500,
+      "max": 4.263256414560601e-14,
+      "mean": 7.766232101857895e-15,
+      "p99": 2.842170943040401e-14
+    },
+    "dirty_price_abs_error": {
+      "n": 500,
+      "max": 4.263256414560601e-14,
+      "mean": 6.94910795573378e-15,
+      "p99": 2.842170943040401e-14
+    },
+    "yield_roundtrip_abs_error": {
+      "n": 2000,
+      "max": 1.1227130336521896e-14,
+      "mean": 7.756469078135098e-17,
+      "p99": 7.915890165577361e-16
+    },
+    "yield_vs_decimal_solver_abs_error": {
+      "n": 100,
+      "max": 5.113964807179627e-15,
+      "mean": 1.1192435867002359e-16,
+      "p99": 8.617412339262607e-16
+    },
+    "modified_duration_abs_error": {
+      "n": 500,
+      "max": 5.329070518200751e-15,
+      "mean": 4.829400768180392e-16,
+      "p99": 3.552713678800501e-15
+    },
+    "curve_clean_price_abs_error": {
+      "n": 500,
+      "max": 5.684341886080802e-14,
+      "mean": 9.173106718662893e-15,
+      "p99": 2.842170943040401e-14
+    }
+  },
+  "memory_layout": {
+    "bytes_per_row": 737.4,
+    "bucketed_bytes": 1474848,
+    "if_padded_to_global_max_bytes": 12336000,
+    "saving_factor": 8.36
+  }
+}
