@@ -1,0 +1,13 @@
+# ILLUSTRATIVE term sheet (fictional issuer). Annual coupon paid on the next business day,
+# quoted with an XIRR-style yield (annual compounding, actual days / 365). ACT/ACT-ICMA makes
+# every full period pay exactly the stated coupon (ACT/365 would pay 366/365 in a leap year).
+name: Sample Finance Ltd 9.25% NCD 2030
+isin: INE000A00001
+issue_date: 2025-04-01
+maturity_date: 2030-04-01
+coupon_rate_percent: 9.25
+coupon_frequency: annual
+day_count: ACT/ACT-ICMA
+business_day_convention: FOLLOWING
+calendar: india_fixed
+yield_convention: xirr

@@ -1,0 +1,8 @@
+{
+  "name": "Sample Zero-Coupon 2030",
+  "issue_date": "2025-06-01",
+  "maturity_date": "2030-06-01",
+  "coupon_rate_percent": 0,
+  "coupon_frequency": 2,
+  "day_count": "30/360"
+}

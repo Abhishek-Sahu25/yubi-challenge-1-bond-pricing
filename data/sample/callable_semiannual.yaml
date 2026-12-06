@@ -1,0 +1,13 @@
+# ILLUSTRATIVE callable/puttable bond with ACT/ACT (ICMA) semi-annual coupons.
+name: Sample Corp 7.5% Callable 2031
+issue_date: 2024-06-30
+maturity_date: 2031-06-30
+end_of_month: true
+coupon_rate_percent: 7.5
+coupon_frequency: semi-annual
+day_count: ACT/ACT-ICMA
+call_schedule:
+  - {date: 2028-06-30, price: 101}
+  - {date: 2029-06-30, price: 100}
+put_schedule:
+  - {date: 2029-06-30, price: 100}

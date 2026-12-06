@@ -1,0 +1,16 @@
+# ILLUSTRATIVE order book (invented). yield_percent = the minimum yield the investor accepts.
+name: Illustrative book for a 50,000,000 issue
+lot: 100000
+orders:
+  - {investor: A, yield_percent: 8.25, quantity: 5000000}
+  - {investor: B, yield_percent: 8.25, quantity: 3000000}
+  - {investor: C, yield_percent: 8.40, quantity: 7500000}
+  - {investor: D, yield_percent: 8.50, quantity: 10000000}
+  - {investor: E, yield_percent: 8.50, quantity: 5000000}
+  - {investor: F, yield_percent: 8.60, quantity: 8000000}
+  - {investor: G, yield_percent: 8.75, quantity: 12000000}
+  - {investor: H, yield_percent: 8.75, quantity: 6000000}
+  - {investor: I, yield_percent: 8.90, quantity: 9000000}
+  - {investor: J, yield_percent: 9.00, quantity: 15000000}
+  - {investor: K, yield_percent: 9.10, quantity: 4000000}
+  - {investor: L, yield_percent: 9.25, quantity: 20000000}

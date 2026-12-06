@@ -1,0 +1,11 @@
+# Runtime + test dependencies - complete transitive closure for Linux, macOS AND Windows, pinned with ==
+# (installed with `pip install --no-deps -r requirements-dev.txt`, so a missing pin fails loudly)
+-r requirements.txt
+pytest==8.3.4
+hypothesis==6.122.3
+attrs==26.1.0
+colorama==0.4.6          # pytest dependency on Windows only
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+sortedcontainers==2.4.0

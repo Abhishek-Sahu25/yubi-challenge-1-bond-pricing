@@ -1,0 +1,12 @@
+# ILLUSTRATIVE amortizing bond: 25% of face repaid on each of the first two anniversaries,
+# remaining 50% at maturity. Coupons accrue on OUTSTANDING principal.
+name: Sample NBFC 10.5% Amortizing 2028
+issue_date: 2025-01-15
+maturity_date: 2028-01-15
+coupon_rate_percent: 10.5
+coupon_frequency: quarterly
+day_count: 30E/360
+business_day_convention: MODIFIED_FOLLOWING
+amortization:
+  - {date: 2026-01-15, percent_of_face: 25}
+  - {date: 2027-01-15, percent_of_face: 25}

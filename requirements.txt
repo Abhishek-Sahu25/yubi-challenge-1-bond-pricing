@@ -1,0 +1,3 @@
+# Runtime dependencies - complete transitive closure, every line pinned with ==
+numpy==2.1.3
+PyYAML==6.0.2

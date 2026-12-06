@@ -1,0 +1,14 @@
+# ILLUSTRATIVE curve - invented numbers for demonstration, NOT market data.
+name: Illustrative zero curve 2026-12-05
+valuation_date: 2026-12-05
+compounding: annual            # zero rates, annually compounded, ACT/365
+pillars:
+  - {date: 2027-03-05, rate_percent: 6.50}
+  - {date: 2027-06-05, rate_percent: 6.58}
+  - {date: 2027-12-05, rate_percent: 6.70}
+  - {date: 2028-12-05, rate_percent: 6.85}
+  - {date: 2029-12-05, rate_percent: 7.00}
+  - {date: 2031-12-05, rate_percent: 7.12}
+  - {date: 2036-12-05, rate_percent: 7.25}
+fixings:                       # observed index fixings, keyed by the floating period START date
+  - {date: 2026-10-01, rate_percent: 6.55}

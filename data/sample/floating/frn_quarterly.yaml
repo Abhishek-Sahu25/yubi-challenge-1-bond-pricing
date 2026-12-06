@@ -1,0 +1,13 @@
+# ILLUSTRATIVE floating-rate note: coupon = clamp(index + 1.25%, 5%, 12%), quarterly, ACT/365.
+# Needs a curve (+ the 2026-10-01 fixing) - see data/sample/market/curve_illustrative.yaml
+name: Sample FRN 2029 (index + 125bp)
+issue_date: 2026-04-01
+maturity_date: 2029-04-01
+coupon_frequency: quarterly
+day_count: ACT/365
+business_day_convention: FOLLOWING
+floating:
+  spread_percent: 1.25
+  floor_percent: 5
+  cap_percent: 12
+  index: ILLUSTRATIVE-OVERNIGHT
